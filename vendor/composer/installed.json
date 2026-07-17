@@ -2,17 +2,17 @@
     "packages": [
         {
             "name": "debugbundle/sdk-php",
-            "version": "v1.1.2",
-            "version_normalized": "1.1.2.0",
+            "version": "v1.1.3",
+            "version_normalized": "1.1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/debugbundle/debugbundle-php.git",
-                "reference": "32ea03cbe44516b757e3b31f8b3b211c764a8599"
+                "reference": "2ecae408096efecaa41e4d0da6a4df008138521a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/debugbundle/debugbundle-php/zipball/32ea03cbe44516b757e3b31f8b3b211c764a8599",
-                "reference": "32ea03cbe44516b757e3b31f8b3b211c764a8599",
+                "url": "https://api.github.com/repos/debugbundle/debugbundle-php/zipball/2ecae408096efecaa41e4d0da6a4df008138521a",
+                "reference": "2ecae408096efecaa41e4d0da6a4df008138521a",
                 "shasum": ""
             },
             "require": {
@@ -33,7 +33,7 @@
                 "symfony/http-foundation": "^7.2",
                 "symfony/http-kernel": "^7.2"
             },
-            "time": "2026-06-19T09:41:20+00:00",
+            "time": "2026-07-16T22:29:12+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
