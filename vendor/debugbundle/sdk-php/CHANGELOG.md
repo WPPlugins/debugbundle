@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-07-28
+
+### Added
+
+- Added the universal `BeforeSend` event hook and canonical object wrapping for scalar/list probe values.
+
+### Fixed
+
+- Reconcile connected ingestion acknowledgements per event, retaining only retryable rejections and withholding delivery health when no event was accepted.
+
+## [1.2.0] - 2026-07-17
+
+### Added
+- Corrected the semantic release line for browser-relay analytics support. Relay handlers accept credential-free `analytics_event` envelopes while preserving only the required analytics correlation fields and stripping browser-supplied credentials.
+
 ## [1.1.3] - 2026-07-16
 
 ### Added
