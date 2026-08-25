@@ -3,7 +3,7 @@
         'name' => 'debugbundle/wordpress-plugin',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'c28e31418cb7bfa1307442781610c0beee5d8ae8',
+        'reference' => '91cae932eb8933b895505d39e665e04acb3e7d70',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'debugbundle/wordpress-plugin' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'c28e31418cb7bfa1307442781610c0beee5d8ae8',
+            'reference' => '91cae932eb8933b895505d39e665e04acb3e7d70',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
