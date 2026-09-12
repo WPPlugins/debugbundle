@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'debugbundle/wordpress-plugin',
-        'pretty_version' => 'dev-main',
-        'version' => 'dev-main',
-        'reference' => '91cae932eb8933b895505d39e665e04acb3e7d70',
+        'pretty_version' => 'v1.4.2',
+        'version' => '1.4.2.0',
+        'reference' => '9c43fc5a55f3c4719a34258851819fb7ddad77bb',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'debugbundle/sdk-php' => array(
-            'pretty_version' => 'v1.3.0',
-            'version' => '1.3.0.0',
-            'reference' => 'fc4cc6280fdbc256486ce2e0aa93b7f4361f64a4',
+            'pretty_version' => 'v1.4.0',
+            'version' => '1.4.0.0',
+            'reference' => 'fc274bb76d6e01ac26a0bfcb6cc3b530e6b99286',
             'type' => 'library',
             'install_path' => __DIR__ . '/../debugbundle/sdk-php',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'debugbundle/wordpress-plugin' => array(
-            'pretty_version' => 'dev-main',
-            'version' => 'dev-main',
-            'reference' => '91cae932eb8933b895505d39e665e04acb3e7d70',
+            'pretty_version' => 'v1.4.2',
+            'version' => '1.4.2.0',
+            'reference' => '9c43fc5a55f3c4719a34258851819fb7ddad77bb',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
