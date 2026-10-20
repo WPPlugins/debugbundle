@@ -3,7 +3,7 @@
         'name' => 'debugbundle/wordpress-plugin',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'f33e5843f5fb14e62e07916bd98fb60b36260385',
+        'reference' => '04ac8e566a2909fb8bac293b3fe7c0e0826d400f',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'debugbundle/sdk-php' => array(
-            'pretty_version' => 'v2.0.1',
-            'version' => '2.0.1.0',
-            'reference' => '3f81b2b3a17c3bc10239766f0f308f510703f66d',
+            'pretty_version' => 'v2.0.2',
+            'version' => '2.0.2.0',
+            'reference' => '18a5db013648b53493924b524b14240929f234ee',
             'type' => 'library',
             'install_path' => __DIR__ . '/../debugbundle/sdk-php',
             'aliases' => array(),
@@ -22,7 +22,7 @@
         'debugbundle/wordpress-plugin' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'f33e5843f5fb14e62e07916bd98fb60b36260385',
+            'reference' => '04ac8e566a2909fb8bac293b3fe7c0e0826d400f',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
