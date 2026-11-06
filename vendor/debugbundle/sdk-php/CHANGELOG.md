@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-11-06
+
+- Final audit: release exception identity after rejected hooks, sampling or queue admission while keeping the recursive-hook guard.
+
+- Route Monolog/PSR-3 error records containing context.exception through native exception capture once, preserving causes and the log message. Reuse existing request identity and redaction safeguards.
+- Existing event schemas remain compatible; complete exception inputs may create new future fingerprints. Consumer installations require an explicit upgrade.
+
+## [2.1.0] - 2026-11-01
+
 - Read native chunked HTTP acknowledgements without casting PHP's decoding stream to a socket; retain the same response byte cap and whole-response deadline.
 - Validate complete hook envelopes with the vendored accepting schema; own native
   JSON without application serializers/clone handlers and revalidate privacy
@@ -20,7 +29,7 @@
   intersection, legacy response compatibility and original-error-only downgrade.
 - Bound native HTTP response bodies and their read deadline; guard hook/probe
   reentrancy and destination changes without invoking custom error formatters.
-- Qualify the candidate with canonical wire schemas, real PHP 8.2/8.5 engine
+- Qualify the release with canonical wire schemas, real PHP 8.2/8.5 engine
   fatals, installed-package smoke checks and legacy/enriched PHP-FPM paths.
 
 ## [2.0.2] - 2026-10-20
