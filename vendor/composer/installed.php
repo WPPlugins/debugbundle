@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'debugbundle/wordpress-plugin',
-        'pretty_version' => 'v2.3.1',
-        'version' => '2.3.1.0',
-        'reference' => 'd5af3834c58ec6c32d76e5df05bb791e284278de',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '0b175a1a1af4db80444edd235bf404a2c6346c46',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'debugbundle/wordpress-plugin' => array(
-            'pretty_version' => 'v2.3.1',
-            'version' => '2.3.1.0',
-            'reference' => 'd5af3834c58ec6c32d76e5df05bb791e284278de',
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '0b175a1a1af4db80444edd235bf404a2c6346c46',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
